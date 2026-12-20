@@ -4,7 +4,7 @@
 Воспроизводимый аналитический пайплайн для исследования факторов, связанных с наличием сердечного заболевания, на датасете Heart Disease.
 
 ## Источник данных
-https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
+[https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset](https://www.kaggle.com/datasets/cherngs/heart-disease-cleveland-uci)
 
 ## Аналитический вопрос
 Какие клинические и демографические факторы сильнее всего связаны с наличием сердечного заболевания (`target`)?
